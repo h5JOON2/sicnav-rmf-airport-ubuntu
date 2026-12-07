@@ -1,5 +1,7 @@
 # SICNav Airport — Mac–Ubuntu TCP
 
+> **프로젝트 포트폴리오:** [문제 분석 · 담당 경험 · 검증 결과 보기](PORTFOLIO.md)
+
 Ubuntu는 Gazebo 공항 시뮬레이션과 관측 전송·속도 명령 수신을 담당하고, Apple Silicon Mac은 JMID와 ORCA/KKT MPC를 계산합니다. 이 저장소의 현재 실행 경로는 Mac–Ubuntu 통신 버전입니다.
 
 Ubuntu 전용 JMID/MPC 실행 코드와 중복된 구형 TCP 실험 구현은 현재 트리에서 제거했습니다. 기존 커밋 이력은 유지됩니다. 저장소 이름의 `-ubuntu`는 기존 URL을 유지하기 위한 이름이며, Ubuntu 단독 계산 모드를 뜻하지 않습니다.
